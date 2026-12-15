@@ -149,6 +149,11 @@ Open the local URL displayed in your terminal:
 ```text
 http://localhost:8501
 ```
+## Screenshots
+<img width="1876" height="872" alt="01 -Gemini Semantic Document Search" src="https://github.com/user-attachments/assets/c69f2326-7dba-4dff-9650-f34d9a139172" />
+<img width="1875" height="832" alt="02 -Question Answering Interface" src="https://github.com/user-attachments/assets/82182642-43e1-46ad-860d-1e95b0b9c46a" />
+
+
 
 ## 🧪 Sample Use Case: Student Database Search
 
