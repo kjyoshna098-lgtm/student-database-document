@@ -20,7 +20,7 @@ st.title("🔎 Semantic Document Search")
 st.caption("Streamlit · Gemini API · ChromaDB · Retrieval-Augmented Generation")
 
 EMBED_MODEL = "gemini-embedding-001"
-CHAT_MODEL = "gemini-2.5-flash"
+CHAT_MODEL = "gemini-3.5-flash"
 EMBED_DIM = 768
 DB_PATH = os.getenv("CHROMA_DB_PATH", "./chroma_db")
 
